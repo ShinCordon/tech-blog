@@ -94,9 +94,9 @@ The article also reports average star ratings for the leading apps on each store
 | YouTube | 4.67 | 3.86 |
 | Instagram | 4.69 | 4.00 |
 | TikTok | 4.73 | 3.99 |
-| Spotify | 4.78 | 4.30 |
 
-*These are the averages reported in the study's store leaderboards, not newly measured scores. The source reports the Google Play Spotify score as 4.30 in its associated dataset summary; the exact app-page value may change.*
+
+*These are the averages reported in the study's store leaderboards, not newly measured scores. Spotify is excluded because the article does not provide its Google Play average in the same comparison.*
 
 ### What the numbers show
 
